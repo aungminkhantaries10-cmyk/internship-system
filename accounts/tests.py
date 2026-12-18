@@ -3,7 +3,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
 from django.urls import reverse
 
-from .models import InternshipRequest
+from internships.models import InternshipRequest
 
 
 User = get_user_model()
