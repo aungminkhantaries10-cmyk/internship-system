@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Profile</title></head>
+<body>
+  <h2>User Profile</h2>
+  <p><strong>Username:</strong> {{ username }}</p>
+  <p><strong>Email:</strong> {{ email }}</p>
+  <p><strong>Student ID:</strong> {{ student_id|default:"-" }}</p>
+  <p><strong>Faculty:</strong> {{ faculty|default:"-" }}</p>
+  <p><strong>Role:</strong> {{ role }}</p>
+  <p><a href="{% url 'dashboard' %}">Dashboard</a> | <a href="{% url 'logout' %}">Logout</a></p>
+</body>
+</html>
